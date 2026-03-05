@@ -1,0 +1,29 @@
+<section class="section">
+
+<h1>Treatments</h1>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Acupuncture</h3>
+<p>Fine needles stimulate meridians to regulate Qi, improve circulation and restore balance.</p>
+</div>
+
+<div class="card">
+<h3>Herbal Medicine</h3>
+<p>Custom herbal prescriptions supporting internal balance, digestion and immunity.</p>
+</div>
+
+<div class="card">
+<h3>Massage & Cupping</h3>
+<p>Manual therapy and cupping improve blood flow, relieve muscle tension and support recovery.</p>
+</div>
+
+<div class="card">
+<h3>Cosmetic Acupuncture</h3>
+<p>Natural facial rejuvenation supporting collagen, circulation and skin vitality.</p>
+</div>
+
+</div>
+
+</section>

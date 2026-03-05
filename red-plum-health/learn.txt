@@ -1,0 +1,9 @@
+<section class="section">
+
+<h1>Learn</h1>
+
+<div id="blogCards" class="card-grid"></div>
+
+</section>
+
+<script src="js/blog.js"></script>

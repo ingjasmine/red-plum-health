@@ -1,0 +1,39 @@
+<section class="section">
+
+<h1>About Jasmine</h1>
+
+<p>
+Hi, my name is Jasmine – I'm a Chinese Medicine Practitioner based in Surry Hills.
+It's a privilege to work with people seeking natural and effective ways to heal
+from suffering and cultivate healthy ways of living.
+</p>
+
+<p>
+My joy is seeing how acupuncture, herbs and simple lifestyle changes can enhance
+one's quality of life and bring back the sparkle in the eye — the 神 Shen (Spirit).
+</p>
+
+<p>
+Get in touch to ask me about ways Chinese Medicine can help you,
+or explore my site to learn about TCM and treatment strategies.
+</p>
+
+<p>
+I believe it's never too late to start kicking health goals and I will meet you
+wherever you're starting from today.
+</p>
+
+<p>
+Yours in health,<br>
+Jasmine Ing
+</p>
+
+<h2>Clinic Locations</h2>
+
+<ul>
+<li>62 Foster Street — Surry Hills</li>
+<li>Lume — 72A Oxford Street, Paddington</li>
+<li>Project DAO — Shop 2/8 Boundary Street, Alexandria</li>
+</ul>
+
+</section>

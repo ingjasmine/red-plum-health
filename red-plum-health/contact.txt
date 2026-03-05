@@ -1,0 +1,19 @@
+<section class="section">
+
+<h1>Contact</h1>
+
+<p>Email: info@redplumhealth.com.au</p>
+
+<form action="https://formspree.io/f/yourID" method="POST">
+
+<input type="text" name="name" placeholder="Name" required>
+
+<input type="email" name="email" placeholder="Email" required>
+
+<textarea name="message" placeholder="Message"></textarea>
+
+<button class="button" type="submit">Send Message</button>
+
+</form>
+
+</section>
